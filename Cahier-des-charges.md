@@ -41,6 +41,7 @@ Le client cherche par dessus tout un gain de temps par rapport à la gestion de 
 * Le projet comporte une interface graphique
 * Le projet comporte une 'interface' en ligne de commande
 * Le projet doit être suffisamment intuitif
+* Le niveau de sécurité doit être très élevé étant donné l'objectif du projet => une double authentification sera obligatoire
 
 ## Gestion de projet et maintenance
 
