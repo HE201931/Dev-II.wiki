@@ -34,6 +34,8 @@ Le client cherche par dessus tout un gain de temps par rapport à la gestion de 
 * La prise en compte de tests personnalisés pour chacun des sites [!]
 * Notifications quant à un problème technique sur l'un des sites (possibilités : email, numéro de téléphones...) [!]
 
+Légende : [!] = priorité faible, [!!] = priorité élevé, [!!!] = priorité très élevée
+
 ### Exigences techniques
 
 * Le projet doit être réalisé à l'aide du langage Python
