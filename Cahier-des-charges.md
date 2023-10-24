@@ -47,9 +47,9 @@ Légende : [!] = priorité faible, [!!] = priorité élevé, [!!!] = priorité t
 
 ### MVP 
 
-## Gestion de projet et maintenance
-
 Le MVP du projet est un programme sous forme de lignes de commandes lui indiquant si un site est fonctionnel et dans le cas contraire, lui donner l'origine du problème.
+
+## Gestion de projet et maintenance
 
 ### Gestion du projet
 
