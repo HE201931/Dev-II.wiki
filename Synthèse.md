@@ -1,3 +1,4 @@
+## Note : il vaut mieux télécharger l'image pour zoomer. Il est activé jusqu'à 200%.
 ![Synthèse](https://github.com/HE201931/Dev-II/assets/71380301/32c4a37c-cbcd-41d6-8a53-603e1ecfbfb6)
 
 ```xml
