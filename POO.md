@@ -1,18 +1,17 @@
 # Diagramme de base
 
-+-------------------------+
+
+
 |       ServerSocket      |
-+-------------------------+
 | - socket: socket        |
 |-------------------------|
 | + start_server(): void        |
 | + handle_client(socket): void |
 | + close_server(): void  	|
-+-------------------------+
 
-+-------------------------+
+
+
 |       ClientSocket      |
-+-------------------------+
 | - socket: socket        |	
 |-------------------------|
 | + connect_to_server(): void 	|
@@ -20,7 +19,7 @@
 | + receive_data(): void   	|
 | + handle_data(data): void   	|
 | + close_connection(): void	|
-+-------------------------+
+
 
 ![UML](https://github.com/HE201931/Dev-II/assets/71380301/2a0af347-6805-4d1a-ae6f-8c2e0118ad0b)
 
